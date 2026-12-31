@@ -8,6 +8,7 @@ import {
   Lock,
   Save,
   X,
+  Camera,
   CheckCircle2,
   KeyRound,
   Eye,
@@ -86,12 +87,8 @@ export default function App() {
       <header className="relative z-10 border-b border-white/5 backdrop-blur-sm">
         <div className="max-w-6xl mx-auto px-5 sm:px-8 py-4 flex items-center justify-between">
           <div className="flex items-center gap-2.5">
-            <div className="h-9 w-9 rounded-xl overflow-hidden border border-amber-200/20 bg-slate-950 shadow-lg shadow-amber-500/10">
-              <img
-                src="/1798678174937.jpg"
-                alt="Pay Snap logo"
-                className="h-full w-full object-cover scale-[1.8]"
-              />
+            <div className="h-9 w-9 rounded-xl bg-gradient-to-br from-emerald-400 to-teal-600 flex items-center justify-center shadow-lg shadow-emerald-500/20">
+              <Camera className="h-5 w-5 text-slate-950" strokeWidth={2.5} />
             </div>
             <div>
               <h1 className="text-lg font-bold tracking-tight leading-none">Pay Snap</h1>
